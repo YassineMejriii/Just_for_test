@@ -1,0 +1,5 @@
+id,name,image_url,price,brand,category,description
+prod_001,Nike Air Force 1 Low White,https://example.com/af1.jpg,420,Nike,Footwear,"Classic white leather sneakers"
+prod_002,Adidas Superstar Black,https://example.com/superstar.jpg,390,Adidas,Footwear,"Legendary black and white Adidas sneakers"
+prod_003,Dell G15 5530,https://example.com/dell_g15.jpg,3500,Dell,Electronics,"Gaming laptop with Dark Shadow Gray color"
+prod_004,Dell Laptop,https://example.com/dell.jpg,2800,Dell,Electronics,"Dell business laptop"

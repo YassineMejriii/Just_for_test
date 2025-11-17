@@ -1,0 +1,61 @@
+# ShopLens Backend Configuration
+
+# Application Settings
+app:
+  name: "ShopLens"
+  version: "1.0.0"
+  debug: true
+  host: "0.0.0.0"
+  port: 5000
+
+# Recognizer Configuration
+recognizer:
+  primary: "gemini"
+  fallback: "resnet"
+  timeout: 10
+  cache_enabled: true
+  cache_ttl: 3600
+
+# Gemini API Settings
+gemini:
+  model: "gemini-2.5-flash"
+  temperature: 0.1
+  max_retries: 3
+
+# OpenAI Settings (optional)
+openai:
+  model: "gpt-4-vision-preview"
+  max_tokens: 500
+
+# ResNet + Faiss Settings
+resnet:
+  model: "resnet50"
+  weights: "imagenet"
+  feature_dim: 2048
+
+faiss:
+  index_path: "data/index/product_index.faiss"
+  similarity_threshold: 0.7
+  top_k: 10
+
+# Database Configuration
+database:
+  products_csv: "data/database/inventory.csv"
+  shops_csv: "data/database/shops.csv"
+
+# Image Processing
+image:
+  max_size_mb: 10
+  allowed_formats: ["jpg", "jpeg", "png", "webp"]
+  target_size: [224, 224]
+
+# Search Configuration
+search:
+  max_results: 10
+  fuzzy_threshold: 0.75
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/shoplens.log"
